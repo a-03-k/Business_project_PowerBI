@@ -1,2 +1,0 @@
-# Business_project_PowerBI
-Amazon_business_project_PowerBI
