@@ -1,5 +1,8 @@
 Amazon Business PowerBi dashboards
 
+Data source:
+Amazon sales data from kaggle for the year 2019-2022
+
 Problem statements:
 
 KPI requirements
