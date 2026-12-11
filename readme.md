@@ -20,3 +20,6 @@ Chart requirements
 3. Sales by product category(Text/heat map) provide highlevel overview of sales across different products categories.
 4. Products by YTD sales (Bar chart) highlight the top performing products based on YTD sales to focus on key revenue generators.
 5. Top 5 products by YTD reviews (Bar chart) identify top-rated products by YTD reviews to understand customer preferences.
+
+Screenshots
+dashboard preview: (https://github.com/a-03-k/Business_project_PowerBI/blob/main/amazonbi.JPG)
