@@ -1,4 +1,5 @@
 Amazon Business PowerBi dashboards
+A descriptive dashboard for Amazon products sales based on annual sales, reviews and revenues.
 
 Data source:
 Amazon sales data from kaggle for the year 2019-2022
